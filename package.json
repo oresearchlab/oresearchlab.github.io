@@ -1,0 +1,14 @@
+{
+  "name": "oresearchlab.github.io",
+  "private": true,
+  "scripts": {
+    "tokens": "./ocots-style/bin/ocots-style build",
+    "predev": "npm run tokens",
+    "prebuild": "npm run tokens",
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
