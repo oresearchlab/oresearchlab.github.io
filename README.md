@@ -13,6 +13,6 @@ npm run dev      # http://localhost:5173
 npm run build
 ```
 
-- **Style**: from [ocots-style](https://github.com/ocots/ocots-style), a submodule pinned on a tag. `npm run dev` and `npm run build` first run `ocots-style build`. To update: `git -C ocots-style fetch --tags && git -C ocots-style checkout vX.Y.Z`, then commit.
-- **Navigation bar**: `ocots-style/vitepress/nav.ts`, shared by the three sites.
+- **Style**: from [design-tokens](https://github.com/ocots/design-tokens), a submodule pinned on a tag. `npm run dev` and `npm run build` first run `ocots-style build`. To update: `git -C design-tokens fetch --tags && git -C design-tokens checkout vX.Y.Z`, then commit.
+- **Navigation bar**: `design-tokens/vitepress/nav.ts`, shared by the three sites.
 - **Deploy**: GitHub Actions (`.github/workflows/deploy.yml`) on every push to `main`; Pages source is "GitHub Actions". Project sites of the organisation stay under `/<repository>/`.
